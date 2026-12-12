@@ -30,7 +30,7 @@
     "@aws-sdk/credential-providers": "^3.1140.0",
     "@aws-sdk/dsql-signer": "^3.1140.0",
     "@aws/aurora-dsql-node-postgres-connector": "^0.1.9",
-    "@hono/node-server": "^2.1.1",
+    "@hono/node-server": "^2.1.11",
     "@hono/oidc-auth": "^1.10.0",
     "@hono/zod-validator": "^0.9.1",
     "@tag-todo/shared": "workspace:*",
